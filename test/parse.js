@@ -2,6 +2,7 @@ var parse = require('../');
 var test = require('tape');
 
 test('numeric', function(t) {
+  t.deepEqual(parse('12345'), null, 'too many digits');
   t.deepEqual(parse('3'), { hour: 3, minute: 0 }, '3');
   t.deepEqual(parse('23'), { hour: 23, minute: 0 }, '23');
   t.deepEqual(parse('32'), null, '32');
