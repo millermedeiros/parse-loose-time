@@ -61,7 +61,7 @@ function parseNumeric(str) {
       minute = 0;
       break;
     default:
-      return '';
+      return null;
   }
 
   hour = Number(hour);
